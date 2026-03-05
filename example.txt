@@ -1,0 +1,2 @@
+Hii am learning file operations in java
+And am happy to learn it
